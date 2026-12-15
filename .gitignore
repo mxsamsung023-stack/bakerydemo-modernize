@@ -26,3 +26,4 @@ node_modules/
 .claude/settings.local.json
 .ruff_cache/
 .pytest_cache/
+bakerydemodb.2022.bak

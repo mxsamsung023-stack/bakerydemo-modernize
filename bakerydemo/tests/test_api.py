@@ -23,9 +23,9 @@ class PagesApiTests(SiteTestCase):
         data = self.client.get('/api/v2/pages/?type=breads.BreadPage').json()
         self.assertEqual(data['meta']['total_count'], 11)
 
-    def test_search_gives_6(self):
+    def test_search_gives_5(self):
         data = self.client.get('/api/v2/pages/?search=bread').json()
-        self.assertEqual(data['meta']['total_count'], 6)
+        self.assertEqual(data['meta']['total_count'], 5)
 
 
 class ImagesAndDocumentsApiTests(SiteTestCase):

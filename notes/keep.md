@@ -24,7 +24,7 @@
   - 확인: akranes · new-york · hofn 상세가 열리고, 상세에 「Opening hours」와 주소가 있다
 - 매장 상세를 본다 → 영업 상태 문구가 나온다. 확인한 시각(2026-12-15 오후)에는 세 매장 모두 「currently closed」
   - 확인: 영업 상태 문구는 시각에 따라 바뀌므로 테스트에서는 시각을 고정해 본다
-- 검색 `/search/?q=bread`를 한다 → 맞는 빵 · 글이 나온다(예: bagel · black-bread · bread-circuses · icelandic-baking · joy-baking-soda · sliced-bread)
+- 검색 `/search/?q=bread`를 한다 → 맞는 빵 · 글이 나온다(5개: black-bread · bread-circuses · icelandic-baking · joy-baking-soda · sliced-bread)
   - 확인: 결과 주소 확인 (200)
 - 검색어를 비우고 `/search/?q=`를 한다 → 결과가 0건이다
   - 확인: 결과 없음
@@ -37,8 +37,8 @@
   - 확인: 키와 개수 확인 (200)
 - `/api/v2/pages/?type=breads.BreadPage`를 연다 → 11개
   - 확인: 11
-- `/api/v2/pages/?search=bread`를 연다 → 6개
-  - 확인: 6
+- `/api/v2/pages/?search=bread`를 연다 → 5개
+  - 확인: 5
 - `/api/v2/images/`를 연다 → 37개
   - 확인: 37
 - `/api/v2/documents/`를 연다 → 0개

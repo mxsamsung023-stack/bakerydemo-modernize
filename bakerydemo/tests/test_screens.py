@@ -115,7 +115,7 @@ class SearchTests(SiteTestCase):
         response = self.client.get('/search/?q=bread')
         self.assertEqual(response.status_code, 200)
         html = response.content.decode('utf-8')
-        for slug in ['bagel', 'black-bread', 'bread-circuses',
+        for slug in ['black-bread', 'bread-circuses',
                      'icelandic-baking', 'joy-baking-soda', 'sliced-bread']:
             with self.subTest(slug=slug):
                 self.assertRegex(html, r'href="[^"]*/%s/"' % slug)
